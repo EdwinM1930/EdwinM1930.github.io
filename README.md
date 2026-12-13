@@ -116,3 +116,4 @@ I modified the original DoodleNet template by adding a third prediction, an adju
 
 Based on The Coding Train's DoodleNet template, with debugging assistance from ChatGPT.
 
+<!-- Portfolio completed -->
